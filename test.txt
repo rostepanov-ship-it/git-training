@@ -1,1 +1,2 @@
 тестовий
+test gtt-pull
